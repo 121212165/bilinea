@@ -21,7 +21,7 @@
     "prettier": "^3.4.2",
     "typescript": "^5.7.3",
     "typescript-eslint": "^8.20.0",
-    "vitest": "^2.1.8"
+    "vitest": "^5.1.2"
   },
   "dependencies": {
     "pdfjs-dist": "6.4.299"
